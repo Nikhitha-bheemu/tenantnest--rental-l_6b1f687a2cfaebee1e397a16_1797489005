@@ -1,0 +1,1 @@
+Create all custom objects, define relationships, build page layouts, set up validation rules, configure field-level security, and assign user roles (Property Manager, Accounts Executive, Admin).
