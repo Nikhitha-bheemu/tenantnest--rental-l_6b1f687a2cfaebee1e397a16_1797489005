@@ -1,0 +1,1 @@
+Build formula and roll-up fields, create a Scheduled Flow for monthly rent records, configure record-triggered flows for status updates, and set up email alerts for rent reminders and overdue notices.
