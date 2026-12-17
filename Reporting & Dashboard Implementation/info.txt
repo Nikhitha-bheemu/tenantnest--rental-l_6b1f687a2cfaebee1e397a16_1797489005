@@ -1,0 +1,1 @@
+Design and deploy reports for occupancy rates, collected rent, and overdue payments. Create a dashboard to visualize these key metrics for property managers.
