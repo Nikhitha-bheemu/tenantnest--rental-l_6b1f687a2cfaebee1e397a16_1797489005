@@ -1,0 +1,1 @@
+Integrate it into a custom Lightning App accessible to Property Managers. Conduct final testing and prepare demo.
